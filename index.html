@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>강아지 댓글 안전장치</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="tag">온라인 갈등 안전장치</p>
+        <h1>강아지 댓글 지킴이 🐶</h1>
+        <p class="desc">
+          상처 주는 말이 들어간 댓글을 쓰면 강아지가 달려와 나쁜 말을 물고 가요.
+          남은 말은 더 안전한 댓글로 올라갑니다.
+        </p>
+      </div>
+      <div class="dog-badge">🐶</div>
+    </section>
+
+    <section class="comment-box">
+      <label for="commentInput">댓글 쓰기</label>
+      <textarea id="commentInput" placeholder="댓글을 입력해 보세요."></textarea>
+
+      <div class="actions">
+        <button id="submitBtn">댓글 확인</button>
+        <button id="resetBtn" type="button">초기화</button>
+      </div>
+
+      <p id="notice" class="notice">상대방이 듣고 상처받지 않을 말인지 한 번 더 생각해 봐요.</p>
+    </section>
+
+    <section class="stage" aria-live="polite">
+      <div id="badWordBubble" class="bad-word-bubble"></div>
+      <div id="dog" class="dog">🐕</div>
+    </section>
+
+    <section class="comments-panel">
+      <div class="panel-title">
+        <h2>댓글</h2>
+        <span id="commentCount">댓글 수 0개</span>
+      </div>
+      <ul id="commentList" class="comment-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
